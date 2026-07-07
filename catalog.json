@@ -1,0 +1,45 @@
+{
+  "catalog_version": 1,
+  "updated": "2026-07-07",
+  "games": [
+    {
+      "id": "killspire",
+      "name": "KILLSPIRE",
+      "author": "PamukDevStuff",
+      "genre": "Shooter",
+      "version": "hotfix-2",
+      "description": "Fast paced shooter with Arsenal.",
+      "changelog": "Panzerfaust Doppelfeuer-Bug gefixt, Ragdoll-Performance verbessert, Waffenaufnahme-Bug gefixt.",
+      "icon": "https://img.itch.zone/aW1nLzI0NjM1OTM0LnBuZw==/original/QMW9Cb.png",
+      "banner": "https://img.itch.zone/aW1hZ2UvNDEzNDE5Mi8yNjA2MjA0OC5wbmc=/original/YZBHfd.png",
+      "download_url": "https://github.com/Pamukdevstuff/fcghub/releases/download/game/Killspire.zip",
+      "size_mb": 734
+    },
+    {
+      "id": "crepy-hous",
+      "name": "Crepy Hous",
+      "author": "AkiDevelops",
+      "genre": "Horror / Exploration",
+      "version": "v0.1.7",
+      "description": "Horror exploration game.",
+      "changelog": "",
+      "icon": "https://raw.githubusercontent.com/github/explore/main/topics/horror/horror.png",
+      "banner": "https://cdn.discordapp.com/attachments/1225162107490930728/1479634204957474846/image.png",
+      "download_url": "https://github.com/AkiDevelops/crepyhous/releases/download/v0.1.7/Build.zip",
+      "size_mb": null
+    },
+    {
+      "id": "paperwork-fishy-cat",
+      "name": "Paperwork of fishy cat",
+      "author": "PamukDevStuff",
+      "genre": "Puzzle / Office-Sim",
+      "version": "deluxe",
+      "description": "A game where you need to make paperwork",
+      "changelog": "",
+      "icon": "https://img.itch.zone/aW1nLzIwNDY4NjUxLnBuZw==/original/rQ1Pdl.png",
+      "banner": "https://img.itch.zone/aW1hZ2UvMzQzMDQ2NS8yMDQ2ODU1Mi5wbmc=/347x500/akyajP.png",
+      "download_url": "https://github.com/Pamukdevstuff/PWOFCD/releases/download/game/Paper.work.of.fishy.cat.Deluxe.zip",
+      "size_mb": null
+    }
+  ]
+}
